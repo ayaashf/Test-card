@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-  <title>Deal a Mudi — v4.0 alpha</title>
+  <title>Deal a Mudi — v4.0 beta</title>
   <link rel="apple-touch-icon" href="https://i.ibb.co/hJ3WL6zf/logo-reduced.jpg" />
   <link rel="apple-touch-icon" sizes="180x180" href="https://i.ibb.co/hJ3WL6zf/logo-reduced.jpg" />
   <link rel="icon" type="image/jpeg" href="https://i.ibb.co/hJ3WL6zf/logo-reduced.jpg" />
@@ -761,9 +761,8 @@
 #tabletop-main>.luxury-arena{display:none!important}
 #t3d{position:absolute;inset:0;background:#06241a url(table.jpg) center/cover no-repeat;overflow:hidden;touch-action:manipulation}
 #t3d::before{content:'';position:absolute;inset:0;background:#02120e;opacity:0;transition:opacity .2s;pointer-events:none;z-index:3}
-#t3d.dz-on::before{opacity:.38}
-#t3d.dz-on .t3d-seat{opacity:.55}
-.t3d-seat{position:absolute;transform:translate(-50%,-50%);z-index:5;display:flex;flex-direction:column;align-items:center;cursor:pointer;max-width:40%;transition:opacity .2s}
+#t3d.dz-on::before{opacity:0}
+.t3d-seat{position:absolute;transform:translateX(-50%);z-index:5;display:flex;flex-direction:column;align-items:center;cursor:pointer;max-width:48%;transition:opacity .2s}
 .t3d-plate{display:flex;align-items:center;gap:6px;padding:4px 8px 4px 4px;border-radius:14px;background:linear-gradient(180deg,rgba(6,40,30,.95),rgba(2,18,14,.95));border:2px solid #facc15;box-shadow:0 8px 14px rgba(0,0,0,.6);transform:perspective(420px) rotateX(14deg)}
 .t3d-av{width:36px;height:36px;border-radius:50%;border:2px solid #facc15;overflow:hidden;flex-shrink:0;background:#0f172a}
 .t3d-nm{font-size:11px;font-weight:800;color:#fff;max-width:74px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -774,7 +773,7 @@
 .t3d-chips{display:flex;flex-wrap:wrap;gap:3px;justify-content:center;margin-top:3px;max-width:150px}
 .t3d-chip{font-size:9px;font-weight:900;padding:1px 5px;border-radius:6px;border:1px solid rgba(255,255,255,.75)}
 .t3d-seat.turn .t3d-plate{box-shadow:0 0 0 2px #fde047,0 0 20px 5px rgba(250,204,21,.85)}
-#t3d-center{position:absolute;left:50%;top:50%;width:44%;height:46%;transform:translate(-50%,-50%);border-radius:50%;z-index:4;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+#t3d-center{position:absolute;left:50%;top:56%;width:44%;height:42%;transform:translate(-50%,-50%);border-radius:50%;z-index:4;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
 .t3d-piles{display:flex;align-items:center;gap:14px}
 .t3d-deck{width:62px;height:90px;border-radius:9px;background:linear-gradient(135deg,#065f46,#022c22);border:2px solid #facc15;box-shadow:3px 3px 0 #b8860b,6px 6px 14px rgba(0,0,0,.7);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fde047;font-size:7px;font-weight:900;text-align:center}
 .t3d-deck b{font-size:15px;color:#fff}
@@ -782,19 +781,19 @@
 .t3d-turn{padding:2px 12px;border-radius:999px;background:linear-gradient(90deg,#d97706,#fde047,#d97706);color:#111;font-weight:900;font-size:11px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .t3d-panel{position:absolute;z-index:4;border-radius:14px;background:rgba(2,18,14,.82);border:2px solid rgba(250,204,21,.55);padding:4px 6px;display:flex;flex-direction:column;min-height:0;overflow:hidden;backdrop-filter:blur(4px)}
 .t3d-ptitle{font-size:9px;font-weight:900;color:#fde68a;display:flex;justify-content:space-between;gap:6px;flex-shrink:0}
-#t3d-props{left:2%;bottom:6px;width:62%;height:23%}
-#t3d-bank{right:2%;bottom:6px;width:32%;height:23%}
+#t3d-props{left:2%;bottom:6px;width:62%;height:21%}
+#t3d-bank{right:2%;bottom:6px;width:32%;height:21%}
 #t3d-props-body{flex:1;overflow:auto;display:flex;flex-wrap:wrap;gap:6px;align-content:flex-start}
 #t3d-bank-body{flex:1;overflow:auto;display:flex;align-items:center;gap:3px}
 .dz-lab{display:none;position:absolute;left:50%;top:-1px;transform:translateX(-50%);z-index:6;padding:3px 10px;border-radius:0 0 10px 10px;background:#fde047;color:#111;font-weight:900;font-size:11px;white-space:nowrap;gap:5px;align-items:center}
 .dz-ok .dz-lab{display:flex}
 #t3d-center .dz-lab{top:3%;bottom:auto;border-radius:999px}
-.dz-on .t3d-dz:not(.dz-ok){opacity:.45}
+.dz-on .t3d-dz:not(.dz-ok){opacity:.75}
 .dz-ok{z-index:7!important;box-shadow:0 0 0 3px #fde047,0 0 26px 8px rgba(253,224,71,.65);animation:activePulse 1.2s ease-in-out infinite}
 .dz-ok.dz-hover{background:rgba(253,224,71,.28)}
 #t3d-tools{position:absolute;left:6px;top:6px;z-index:6;display:none;gap:4px}
 #t3d-tools button{padding:3px 8px;border-radius:9px;background:rgba(2,18,14,.85);border:1px solid rgba(250,204,21,.6);color:#fde68a;font-size:10px;font-weight:800}
-.hand-card{position:relative;touch-action:none}
+.hand-card{position:relative;touch-action:manipulation}
 .hand-card.selected{z-index:12}
 #my-hand-container{justify-content:center!important;overflow:visible!important;gap:0!important}
 .t3d-q{position:absolute;top:3px;right:3px;width:20px;height:20px;border-radius:50%;background:#fde047;color:#111;font-weight:900;font-size:12px;display:flex;align-items:center;justify-content:center;z-index:5;border:1.5px solid #111}
@@ -806,8 +805,15 @@
 .t3d-pip{width:20px;height:20px;border-radius:50%;background:#334155;border:2px solid #64748b}
 .t3d-pip.on{background:radial-gradient(circle at 35% 30%,#fff7ae,#facc15 60%,#b45309);border-color:#fff;box-shadow:0 0 12px 3px rgba(253,224,71,.9)}
 .t3d-ghost{position:fixed;z-index:80;pointer-events:none;transform:translate(-50%,-60%) rotate(-5deg) scale(1.08);filter:drop-shadow(0 12px 14px rgba(0,0,0,.7))}
-#card-helper-panel{bottom:calc(23% + 18px)!important;top:auto!important;right:2%!important;left:2%!important;width:auto!important}
-#t3d.dz-on ~ #card-helper-panel #helper-card-buttons{display:none}
+#card-helper-panel{bottom:6px!important;top:auto!important;right:2%!important;left:2%!important;width:auto!important}
+.t3d-spread{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;margin-top:5px;max-width:100%;min-height:24px}
+.t3d-stack{position:relative;width:44px;flex-shrink:0}
+.t3d-mc{position:absolute;left:0;border-radius:4px;overflow:hidden;box-shadow:0 2px 5px rgba(0,0,0,.7)}
+.t3d-stk-n{position:absolute;right:-4px;bottom:-5px;z-index:9;min-width:20px;padding:0 3px;border-radius:7px;font-size:9px;font-weight:900;text-align:center;border:1px solid #fff;box-shadow:0 1px 4px #000}
+.t3d-bk{position:relative;width:26px;height:36px;margin-left:4px;flex-shrink:0}
+.t3d-bk i{position:absolute;inset:0;border-radius:4px;background:linear-gradient(135deg,#065f46,#022c22);border:1.5px solid #facc15;box-shadow:0 2px 4px #000}
+.t3d-bk b{position:absolute;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;color:#fff;font-size:11px;font-weight:900}
+.t3d-none{font-size:9px;font-weight:700;color:rgba(255,255,255,.45);font-style:italic;padding:6px 0}
 @media (max-width:480px){#footer-tools button:first-child{display:none}#btn-end-turn{padding-left:16px!important;padding-right:16px!important}}
 @media (orientation:landscape) and (max-height:520px){
   #game-screen>div.md\:hidden{display:none!important}
@@ -822,7 +828,7 @@
   #t3d-tools{display:flex}
   #t3d-props{left:1%;bottom:4px;width:23%;height:38%}
   #t3d-bank{right:1%;bottom:92px;width:16%;height:30%}
-  #card-helper-panel{top:40px!important;bottom:auto!important;left:50%!important;right:auto!important;transform:translateX(-50%);width:min(420px,60%)!important}
+  #card-helper-panel{top:auto!important;bottom:104px!important;left:25%!important;right:152px!important;width:auto!important}
 }
 </style>
 </head>
@@ -6229,7 +6235,7 @@
       }, 120);
     };
 
-    const WHATS_NEW_VERSION = '3.0';
+    const WHATS_NEW_VERSION = '4.0b';
     const WHATS_NEW_KEY = 'deal_a_mudi_seen_whats_new_v';
 
     function hasSeenWhatsNew() {
@@ -6247,11 +6253,14 @@
 
     window.openWhatsNewModal = function () {
       markWhatsNewSeen();
-      openModal('🔔 What\'s New in v3.0', `
+      openModal('🔔 What\'s New in v4.0 Beta', `
         <div class="space-y-2.5 text-xs text-emerald-50">
           <div class="p-2.5 rounded-2xl bg-yellow-400/15 border border-yellow-400/45 text-center">
-            <span class="font-display font-bold text-sm text-yellow-300">Cinematic Victory &amp; Polish</span>
+            <span class="font-display font-bold text-sm text-yellow-300">New Table Interface (Beta)</span>
           </div>
+          <div class="p-2.5 rounded-xl bg-slate-950/80 border border-emerald-800 space-y-1"><div class="font-extrabold text-yellow-200">🃏 See every opponent's table</div><p class="text-[11px] text-emerald-100/85">Opponents' properties are laid out in front of them, set by set. Tap a seat for a full close-up. Banks stay secret.</p></div>
+          <div class="p-2.5 rounded-xl bg-slate-950/80 border border-emerald-800 space-y-1"><div class="font-extrabold text-yellow-200">👆 Tap a card, then choose</div><p class="text-[11px] text-emerald-100/85">Tap a card, read the one-line help, and pick Bank / Play / Charge Rent from the buttons. Lit zones show where it can go. Hold a card or tap ? for help.</p></div>
+          <div class="p-2.5 rounded-xl bg-slate-950/80 border border-emerald-800 space-y-1"><div class="font-extrabold text-yellow-200">⚡ Plays left</div><p class="text-[11px] text-emerald-100/85">Three glowing dots by End Turn show how many plays you have left.</p></div>
           <div class="p-2.5 rounded-xl bg-slate-950/80 border border-emerald-800 space-y-1">
             <div class="font-extrabold text-yellow-200">🏆 Victory Celebration &amp; Fanfare</div>
             <p class="text-[11px] text-emerald-100/85">When a player wins, an animated Victory showcase displays their name and all 3 winning property sets with triumphant victory music before opening Play Again.</p>
@@ -7154,14 +7163,23 @@ let t3dViewId=null,t3dTipT=null;
 const $=id=>document.getElementById(id);
 const SEATS={1:[[50,13]],2:[[25,17],[75,17]],3:[[14,36],[50,12],[86,36]],4:[[12,42],[33,13],[67,13],[88,42]],5:[[10,46],[25,16],[50,9],[75,16],[90,46]]};
 function chipsHTML(p){return ALL_COLORS.filter(c=>p.properties[c].cards.length).map(c=>{const m=COLOR_META[c],n=p.properties[c].cards.length,full=n>=m.size;return `<span class="t3d-chip" style="background:${m.hex};color:${m.text}">${full?'★':''}${n}/${m.size}</span>`}).join('')}
+function miniCard(c,sc){return `<div style="width:${Math.round(96*sc)}px;height:${Math.round(140*sc)}px;overflow:hidden"><div style="width:96px;height:140px;transform:scale(${sc});transform-origin:top left;pointer-events:none">${renderVisualCardHTMLBase(c,'w-[96px] h-[140px]','')}</div></div>`}
+function spreadHTML(p){
+  const sc=0.46,H=Math.round(140*sc),step=13;
+  const stacks=ALL_COLORS.flatMap(c=>p.properties[c].cards.length?splitColorSets(p,c).map(o=>({c,o})):[]).map(({c,o})=>{
+    const m=COLOR_META[c],n=o.cards.length,h=H+(n-1)*step;
+    return `<div class="t3d-stack" style="height:${h}px">${o.cards.map((cd,i)=>`<div class="t3d-mc" style="top:${i*step}px">${miniCard(cd,sc)}</div>`).join('')}<span class="t3d-stk-n" style="background:${m.hex};color:${m.text}">${o.complete?'★':''}${n}/${m.size}${o.hasHouse?'🏡':''}${o.hasHotel?'🏨':''}</span></div>`}).join('');
+  const bank=p.bank.length?`<div class="t3d-bk"><i style="transform:translate(3px,-3px)"></i><i></i><b>${p.bank.length}</b></div>`:'';
+  return `<div class="t3d-spread">${stacks||'<span class="t3d-none">no properties yet</span>'}${bank}</div>`;
+}
 renderOpponentsZones=function(){
-  const opps=G.players.filter(p=>p.id!==window.localPlayerId),act=getActivePlayer()?.id,pos=SEATS[Math.min(opps.length,5)]||SEATS[5];
-  $('t3d-opps').innerHTML=opps.map((o,i)=>{const [x,y]=pos[i%pos.length],k=Math.min(o.hand.length,7);
-    const fan=Array.from({length:k},(_,j)=>{const d=j-(k-1)/2;return `<i class="t3d-back" style="transform:translateX(-50%) translateX(${d*9}px) rotate(${d*8}deg)"></i>`}).join('');
-    return `<div class="t3d-seat ${o.id===act?'turn':''}" style="left:${x}%;top:${y}%" onclick="t3dView('${o.id}')">
+  const opps=G.players.filter(p=>p.id!==window.localPlayerId),act=getActivePlayer()?.id,n=opps.length;
+  $('t3d-opps').innerHTML=opps.map((o,i)=>{
+    const x=(i+.5)/n*100,y=n>3?(i%2?24:2):2;
+    return `<div class="t3d-seat ${o.id===act?'turn':''}" style="left:${x}%;top:${y}%;width:${Math.floor(92/n)+(n>3?10:0)}%" onclick="t3dView('${o.id}')">
       <div id="chat-slot-${o.id}" class="pointer-events-none absolute -top-6 left-2 z-40"></div>
-      <div class="t3d-plate"><div class="t3d-av">${getAvatarSvg(o.avatar)}</div><div><div class="t3d-nm">${escapeHtml(o.name)}</div><div class="t3d-sub">★ ${getCompletedColors(o).length}/3 sets</div></div><div class="t3d-cnt">${o.hand.length}</div></div>
-      <div class="t3d-fan">${fan}</div><div class="t3d-chips">${chipsHTML(o)}</div></div>`}).join('');
+      <div class="t3d-plate"><div class="t3d-av">${getAvatarSvg(o.avatar)}</div><div><div class="t3d-nm">${escapeHtml(o.name)}</div><div class="t3d-sub">★ ${getCompletedColors(o).length}/3 · 🃏 ${o.hand.length}</div></div><div class="t3d-cnt">${o.hand.length}</div></div>
+      ${spreadHTML(o)}</div>`}).join('');
 };
 window.t3dView=function(id){t3dViewId=id;renderT3dView()};
 function renderT3dView(){
@@ -7178,11 +7196,11 @@ function dzInfo(){
   const c=me.hand.find(x=>x.uid===selectedHandUid);if(!c)return null;
   if(!(isMyTurn()&&!G.pendingAction&&!G.mustDiscard&&G.playsRemaining>0))return null;
   const t=c.type,a=c.action,z={};
-  if(t==='cash')z.bank='BANK '+c.value+'M';
+  if(t==='cash')z.bank='BANK ZONE';
   else if(t==='property')z.prop='BUILD SET';
   else if(t==='wildcard'||t==='rainbow')z.prop='BUILD SET';
-  else if(t==='rent'){z.action='CHARGE RENT';z.bank='BANK AS CASH'}
-  else if(t==='action'){ if(a==='just_say_no')z.bank='BANK AS CASH'; else if(a==='house'||a==='hotel'){z.prop='BUILD';z.bank='BANK AS CASH'} else {z.action=a==='double_rent'?'PAIR WITH RENT (2×)':'PLAY ACTION';z.bank='BANK AS CASH'}}
+  else if(t==='rent'){z.action='CHARGE RENT';z.bank='BANK ZONE'}
+  else if(t==='action'){ if(a==='just_say_no')z.bank='BANK ZONE'; else if(a==='house'||a==='hotel'){z.prop='BUILD';z.bank='BANK ZONE'} else {z.action=a==='double_rent'?'PAIR WITH RENT (2×)':'PLAY ACTION';z.bank='BANK ZONE'}}
   return {c,z};
 }
 function updateDZ(){
@@ -7196,7 +7214,6 @@ function updateDZ(){
 window.t3dZone=function(k){
   const d=dzInfo();
   if(!d||!d.z[k]){if(k==='bank')openPlayerInspector(window.localPlayerId);return}
-  dzDrop(k);
 };
 function dzDrop(k){
   const d=dzInfo();if(!d||!d.z[k])return;const c=d.c,me=getPlayer(window.localPlayerId);
@@ -7231,19 +7248,12 @@ function renderTable3D(){
   const rg=renderGame;renderGame=function(){rg();try{renderTable3D()}catch(e){console.error('t3d',e)}};
   ['selectHandCard','clearSelectedCard'].forEach(n=>{const f=window[n];window[n]=function(){f.apply(this,arguments);updateDZ();fanHand()}});
   addEventListener('resize',()=>{try{fanHand()}catch(e){}});
-  let drag=null,ghost=null,sup=false,lp=null;
+  let lp=null,sup=false;
   const uidOf=c=>((c.getAttribute('onclick')||'').match(/'([^']+)'/)||[])[1];
   document.addEventListener('pointerdown',e=>{const c=e.target.closest('#my-hand-container .hand-card');if(!c||e.target.closest('.t3d-q'))return;const uid=uidOf(c);if(!uid)return;
-    drag={uid,x:e.clientX,y:e.clientY,on:false,el:c};lp=setTimeout(()=>{if(drag&&!drag.on){showTip(uid);drag.tip=true}},500)});
-  document.addEventListener('pointermove',e=>{if(!drag)return;
-    if(!drag.on){if(Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<12)return;clearTimeout(lp);drag.on=true;if(selectedHandUid!==drag.uid)selectHandCard(drag.uid);
-      ghost=drag.el.cloneNode(true);ghost.classList.add('t3d-ghost');ghost.classList.remove('selected');ghost.style.margin='0';document.body.appendChild(ghost)}
-    ghost.style.left=e.clientX+'px';ghost.style.top=e.clientY+'px';
-    const z=document.elementFromPoint(e.clientX,e.clientY)?.closest('.t3d-dz');document.querySelectorAll('.dz-hover').forEach(x=>x.classList.remove('dz-hover'));if(z&&z.classList.contains('dz-ok'))z.classList.add('dz-hover')});
-  const end=e=>{clearTimeout(lp);if(!drag)return;const d=drag;drag=null;if(d.tip||d.on){sup=true;setTimeout(()=>sup=false,60)}
-    if(!d.on)return;ghost&&ghost.remove();ghost=null;document.querySelectorAll('.dz-hover').forEach(x=>x.classList.remove('dz-hover'));
-    const z=document.elementFromPoint(e.clientX,e.clientY)?.closest('.t3d-dz');if(z&&z.classList.contains('dz-ok'))dzDrop(z.dataset.dz)};
-  document.addEventListener('pointerup',end);document.addEventListener('pointercancel',end);
+    clearTimeout(lp);lp=setTimeout(()=>{showTip(uid);sup=true},550)});
+  const end=()=>{clearTimeout(lp);if(sup)setTimeout(()=>sup=false,80)};
+  document.addEventListener('pointerup',end);document.addEventListener('pointercancel',end);document.addEventListener('pointermove',e=>{if(e.pressure===0&&!sup)clearTimeout(lp)});
   document.addEventListener('click',e=>{if(sup){e.stopPropagation();e.preventDefault()}},true);
 })();
 </script>
